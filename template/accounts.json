@@ -1,0 +1,9 @@
+{
+  "_note": "IND is currently blocked by the game server (BR_FFI_BLOCKED_IND_REGION_LOGIN), so IND entries are disabled. Other regions work. Keep this file private.",
+  "default_region": "BD",
+  "rotate_hours": {
+    "IND": 6,
+    "default": 6.5
+  },
+  "accounts": []
+}

@@ -1,0 +1,15 @@
+requests
+httpx
+google
+protobuf
+pycryptodome
+psutil
+PyJWT
+urllib3
+protobuf-decoder
+pytz
+aiohttp
+cfonts
+google-play-scraper
+
+python-dotenv>=1.0,<2.0
