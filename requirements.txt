@@ -1,0 +1,17 @@
+# ===== मास्टर रनर (master_runner.py) =====
+python-telegram-bot>=22.7
+psutil
+
+# ===== बॉट पैकेज (main.py और उसकी फाइलों के लिए) =====
+requests
+httpx
+google
+protobuf
+pycryptodome
+PyJWT
+urllib3
+protobuf-decoder
+pytz
+aiohttp
+cfonts
+google-play-scraper
